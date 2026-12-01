@@ -142,6 +142,8 @@ export const TRANSLATION_KEYS = [
   'nav.gallery',
   'nav.contact',
   'nav.ariaLabel',
+  // Page shell
+  'shell.skipToContent',
   // Hero
   'hero.cta',
   'hero.secondaryCta',
@@ -154,6 +156,8 @@ export const TRANSLATION_KEYS = [
   // About section
   'about.title',
   'about.subtitle',
+  'about.address',
+  'about.hours',
   'about.meetTeam',
   'about.readMore',
   // Gallery

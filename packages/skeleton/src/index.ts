@@ -33,11 +33,24 @@ export { ThemeProvider, useTheme, buildCssVars } from './theme'
 export {
   Header,
   Footer,
+  PageShell,
   Hero,
   ServicesSection,
   AboutSection,
   Gallery,
   ContactSection,
   LanguageSwitcher,
+} from './components'
+export type {
+  NavLink,
+  HeaderProps,
+  FooterProps,
+  SocialLink,
+  PageShellProps,
+  HeroProps,
+  ServicesSectionProps,
+  AboutSectionProps,
+  GalleryProps,
+  ContactSectionProps,
 } from './components'
 export { ChatWidget } from './chat'

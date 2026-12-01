@@ -83,17 +83,17 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - **Validates: Requirements 2.3**
     - `theme.tokens.spec.ts`: for generated valid `ThemeTokens`, `buildCssVars` covers every defined slot with matching values
 
-- [ ] 5. Skeleton layout primitives
-  - [ ] 5.1 Implement `Header` (with `LanguageSwitcher`), `Footer`, and semantic page shell
+- [x] 5. Skeleton layout primitives
+  - [x] 5.1 Implement `Header` (with `LanguageSwitcher`), `Footer`, and semantic page shell
     - Semantic landmarks (`<header>`, `<nav>`, `<footer>`), nav links from config, keyboard-focusable navigation
     - All display text from `t()` — no hardcoded strings
     - _Requirements: 2.1, 2.2, 2.4, 8.2, 8.3_
 
-  - [ ] 5.2 Implement `Hero`, `ServicesSection`, `AboutSection`
+  - [x] 5.2 Implement `Hero`, `ServicesSection`, `AboutSection`
     - Render content solely from Business_Data and translations (services list, tagline, contact-derived about content)
     - _Requirements: 2.1, 2.4, 10.2_
 
-  - [ ] 5.3 Implement `Gallery`/feature grid and `ContactSection` (CTA + booking/enquiry form)
+  - [x] 5.3 Implement `Gallery`/feature grid and `ContactSection` (CTA + booking/enquiry form)
     - Alt text per language for gallery images; contact section with form whose fields, labels, and validation messages come from translations
     - Client-side required-field validation with confirmation message in the Active_Language
     - _Requirements: 2.1, 2.4, 7.5, 8.2, 8.3_

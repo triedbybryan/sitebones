@@ -124,6 +124,49 @@
         "chatSessionId": "sess_9314040d-4354-488a-ba2e-a692e79504b7",
         "timestamp": 1796112197852
       }
+    ],
+    "5.1 Implement `Header` (with `LanguageSwitcher`), `Footer`, and semantic page shell": [
+      {
+        "executionId": "4e30dd56-83a5-4d86-a460-e070dfb7fa94",
+        "chatSessionId": "sess_aba93ea1-6c29-4d30-941c-a8e0293af0e3",
+        "timestamp": 1796112488164
+      },
+      {
+        "executionId": "4e30dd56-83a5-4d86-a460-e070dfb7fa94",
+        "chatSessionId": "sess_aba93ea1-6c29-4d30-941c-a8e0293af0e3",
+        "timestamp": 1796112951329
+      }
+    ],
+    "5.2 Implement `Hero`, `ServicesSection`, `AboutSection`": [
+      {
+        "executionId": "4e30dd56-83a5-4d86-a460-e070dfb7fa94",
+        "chatSessionId": "sess_aba93ea1-6c29-4d30-941c-a8e0293af0e3",
+        "timestamp": 1796112971472
+      },
+      {
+        "executionId": "4e30dd56-83a5-4d86-a460-e070dfb7fa94",
+        "chatSessionId": "sess_aba93ea1-6c29-4d30-941c-a8e0293af0e3",
+        "timestamp": 1796113510859
+      }
+    ],
+    "5.3 Implement `Gallery`/feature grid and `ContactSection` (CTA + booking/enquiry form)": [
+      {
+        "executionId": "4e30dd56-83a5-4d86-a460-e070dfb7fa94",
+        "chatSessionId": "sess_aba93ea1-6c29-4d30-941c-a8e0293af0e3",
+        "timestamp": 1796112980372
+      },
+      {
+        "executionId": "4e30dd56-83a5-4d86-a460-e070dfb7fa94",
+        "chatSessionId": "sess_aba93ea1-6c29-4d30-941c-a8e0293af0e3",
+        "timestamp": 1796113519434
+      }
+    ],
+    "5. Skeleton layout primitives": [
+      {
+        "executionId": "4e30dd56-83a5-4d86-a460-e070dfb7fa94",
+        "chatSessionId": "sess_aba93ea1-6c29-4d30-941c-a8e0293af0e3",
+        "timestamp": 1796113519447
+      }
     ]
   }
 }
