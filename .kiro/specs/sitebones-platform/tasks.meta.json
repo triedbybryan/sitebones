@@ -167,6 +167,54 @@
         "chatSessionId": "sess_aba93ea1-6c29-4d30-941c-a8e0293af0e3",
         "timestamp": 1796113519447
       }
+    ],
+    "6.1 Implement `ChatWidget` UI": [
+      {
+        "executionId": "ab21f0e7-ff05-47d7-afd1-192b109f9971",
+        "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
+        "timestamp": 1796113895269
+      },
+      {
+        "executionId": "ab21f0e7-ff05-47d7-afd1-192b109f9971",
+        "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
+        "timestamp": 1796115231881
+      }
+    ],
+    "6.2 Implement mock reply engine": [
+      {
+        "executionId": "ab21f0e7-ff05-47d7-afd1-192b109f9971",
+        "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
+        "timestamp": 1796113895291
+      },
+      {
+        "executionId": "ab21f0e7-ff05-47d7-afd1-192b109f9971",
+        "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
+        "timestamp": 1796115232573
+      }
+    ],
+    "6.3 Implement API client and mode detection": [
+      {
+        "executionId": "ab21f0e7-ff05-47d7-afd1-192b109f9971",
+        "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
+        "timestamp": 1796113895311
+      },
+      {
+        "executionId": "ab21f0e7-ff05-47d7-afd1-192b109f9971",
+        "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
+        "timestamp": 1796115233769
+      }
+    ],
+    "6. Skeleton chat widget (client)": [
+      {
+        "executionId": "ab21f0e7-ff05-47d7-afd1-192b109f9971",
+        "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
+        "timestamp": 1796114851284
+      },
+      {
+        "executionId": "ab21f0e7-ff05-47d7-afd1-192b109f9971",
+        "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
+        "timestamp": 1796115233793
+      }
     ]
   }
 }

@@ -54,3 +54,19 @@ export type {
   ContactSectionProps,
 } from './components'
 export { ChatWidget } from './chat'
+export { mockReply, classifyTrigger } from './chat'
+export type { MockTriggerCategory } from './chat'
+export type { ChatWidgetProps } from './chat'
+export {
+  getReply,
+  sendChatMessage,
+  resolveEndpoint,
+  REQUEST_TIMEOUT_MS,
+} from './chat'
+export type {
+  ChatMessage,
+  ChatReply,
+  ChatRequest,
+  MockReplyFn,
+  GetReplyDeps,
+} from './chat'

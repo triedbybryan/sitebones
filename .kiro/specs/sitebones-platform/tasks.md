@@ -102,16 +102,16 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - Mount each primitive with a sample config; assert required fields render, no hardcoded display strings, `aria-live`/label presence
     - _Requirements: 2.1, 2.4, 8.2_
 
-- [ ] 6. Skeleton chat widget (client)
-  - [ ] 6.1 Implement `ChatWidget` UI
+- [x] 6. Skeleton chat widget (client)
+  - [x] 6.1 Implement `ChatWidget` UI
     - Floating keyboard-reachable button, panel with message history, input, send; `aria-live="polite"` message log announcing new messages; fully keyboard operable
     - _Requirements: 4.4, 8.2_
 
-  - [ ] 6.2 Implement mock reply engine
+  - [x] 6.2 Implement mock reply engine
     - `mockReply(businessData, lang, trigger)` assembles canned multilingual replies from Public_Business_Info templates (hours, service names, fleet, packages), returned within a short delay (<1s); language applies to the next reply after a switch
     - _Requirements: 4.1, 4.2, 4.3, 10.5_
 
-  - [ ] 6.3 Implement API client and mode detection
+  - [x] 6.3 Implement API client and mode detection
     - On send: POST `{ question, lang, history }` to the configured endpoint; if endpoint unset or replies `mode: "mock"`, render local mock reply; otherwise render server reply
     - On network failure: fall back to local mock reply with an unobtrusive note
     - Client never reads, stores, or transmits the LLM_API_Key
