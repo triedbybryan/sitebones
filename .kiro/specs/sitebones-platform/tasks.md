@@ -71,8 +71,8 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - **Validates: Requirements 3.4**
     - `i18n.lookup.spec.ts`: for any key set where en defines k and the active dictionary omits k, `t(k)` returns the en value
 
-- [ ] 4. Skeleton theming layer
-  - [ ] 4.1 Implement `ThemeProvider` and `buildCssVars`
+- [x] 4. Skeleton theming layer
+  - [x] 4.1 Implement `ThemeProvider` and `buildCssVars`
     - `buildCssVars(tokens)` emits a CSS custom property for every token slot (`--color-primary`, `--font-display`, `--radius-sm`, …) with values reflecting the input tokens
     - `ThemeProvider` injects the vars onto `:root` and exposes tokens via context
     - Tailwind utilities reference the vars so token swaps re-skin all components with zero component edits

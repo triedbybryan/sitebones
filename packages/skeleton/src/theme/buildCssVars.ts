@@ -18,5 +18,8 @@ export function buildCssVars(tokens: ThemeTokens): Record<string, string> {
     '--radius-sm': tokens.radii.sm,
     '--radius-md': tokens.radii.md,
     '--radius-lg': tokens.radii.lg,
+    ...(tokens.spacing?.sectionY !== undefined
+      ? { '--spacing-section-y': tokens.spacing.sectionY }
+      : {}),
   }
 }

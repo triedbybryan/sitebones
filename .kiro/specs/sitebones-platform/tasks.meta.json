@@ -105,6 +105,25 @@
         "chatSessionId": "sess_ef1ee1e7-48a5-4e45-af1d-41986743e7ab",
         "timestamp": 1796111037014
       }
+    ],
+    "4.1 Implement `ThemeProvider` and `buildCssVars`": [
+      {
+        "executionId": "4f4c1237-660e-4e1c-b166-34271cb406e7",
+        "chatSessionId": "sess_9314040d-4354-488a-ba2e-a692e79504b7",
+        "timestamp": 1796111855722
+      },
+      {
+        "executionId": "4f4c1237-660e-4e1c-b166-34271cb406e7",
+        "chatSessionId": "sess_9314040d-4354-488a-ba2e-a692e79504b7",
+        "timestamp": 1796112197833
+      }
+    ],
+    "4. Skeleton theming layer": [
+      {
+        "executionId": "4f4c1237-660e-4e1c-b166-34271cb406e7",
+        "chatSessionId": "sess_9314040d-4354-488a-ba2e-a692e79504b7",
+        "timestamp": 1796112197852
+      }
     ]
   }
 }

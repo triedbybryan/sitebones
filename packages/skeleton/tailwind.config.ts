@@ -34,6 +34,9 @@ const config: Config = {
         md: 'var(--radius-md)',
         lg: 'var(--radius-lg)',
       },
+      spacing: {
+        'section-y': 'var(--spacing-section-y)',
+      },
     },
   },
   plugins: [],
