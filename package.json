@@ -1,0 +1,25 @@
+{
+  "name": "sitebones",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SiteBones: a reusable React site skeleton monorepo (skeleton package + demo apps), configured through business data, theme tokens, and translations.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/seroja-beauty",
+    "dev:seroja": "npm run dev --workspace=apps/seroja-beauty",
+    "dev:jalan": "npm run dev --workspace=apps/jalan-tours",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}

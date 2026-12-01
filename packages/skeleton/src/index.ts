@@ -1,0 +1,33 @@
+/**
+ * @sitebones/skeleton public export surface (Requirements 1.1, 9.2).
+ * Apps import only from this module — never from skeleton internals.
+ */
+export type {
+  BusinessData,
+  ServiceItem,
+  TeamMember,
+  FleetItem,
+  TourPackage,
+  ContactInfo,
+  GalleryImage,
+  ThemeTokens,
+  TranslationDict,
+  TranslationKey,
+  Lang,
+  SiteConfig,
+} from './schema'
+export { defineConfig } from './config'
+export type { ValidatedSiteConfig, I18nApi } from './config'
+export { I18nProvider, useI18n, LANG_STORAGE_KEY } from './i18n'
+export { ThemeProvider, useTheme, buildCssVars } from './theme'
+export {
+  Header,
+  Footer,
+  Hero,
+  ServicesSection,
+  AboutSection,
+  Gallery,
+  ContactSection,
+  LanguageSwitcher,
+} from './components'
+export { ChatWidget } from './chat'

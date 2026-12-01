@@ -6,22 +6,22 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
 
 ## Tasks
 
-- [ ] 1. Scaffold workspace, tooling, and shared configuration
-  - [ ] 1.1 Create npm workspaces root
+- [x] 1. Scaffold workspace, tooling, and shared configuration
+  - [x] 1.1 Create npm workspaces root
     - Create root `package.json` with `"workspaces": ["packages/*", "apps/*"]`
     - Add root scripts: `dev` (per-workspace via `--workspace`), `build` (all workspaces: `tsc --noEmit` + Vite build), `test` (Vitest `--run` across workspaces)
     - Create `tsconfig.base.json` with shared strict TS settings (React JSX, ES2022, bundler module resolution)
     - Add `vitest.workspace.ts` registering all workspace test projects
     - _Requirements: 9.1, 9.2_
 
-  - [ ] 1.2 Scaffold `packages/skeleton` package
+  - [x] 1.2 Scaffold `packages/skeleton` package
     - Create `packages/skeleton/package.json` (name `@sitebones/skeleton`, peer deps react/react-dom, deps tailwind, dev deps typescript/vitest/fast-check/@vitejs/plugin-react)
     - Create `tsconfig.json` extending base, and `tailwind.config.ts` whose utilities reference CSS-variable token slots (`bg-primary` → `var(--color-primary)`, etc.)
     - Create `src/index.ts` public export surface per design (schema types, `defineConfig`, `I18nProvider`/`useI18n`, `ThemeProvider`/`buildCssVars`, layout components, `LanguageSwitcher`, `ChatWidget`)
     - Create `tests/` directory with a smoke test that imports the public API
     - _Requirements: 1.1, 9.2_
 
-  - [ ] 1.3 Scaffold both app workspaces
+  - [x] 1.3 Scaffold both app workspaces
     - Create `apps/seroja-beauty` and `apps/jalan-tours` Vite React TS apps with `package.json` depending on `@sitebones/skeleton`
     - Create `vite.config.ts` for each (root: app dir, `/api` aliased for local dev of the serverless chat function)
     - Create `vercel.json` for each mapping `/api/chat` to the serverless function

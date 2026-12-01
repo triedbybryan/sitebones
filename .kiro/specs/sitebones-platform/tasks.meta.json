@@ -1,0 +1,48 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create npm workspaces root": [
+      {
+        "executionId": "8c1dc6b4-911d-42f7-8e12-9f547b52c2f8",
+        "chatSessionId": "sess_7145b3c6-80d9-45ad-81a5-fa119a5a7bba",
+        "timestamp": 1796108928271
+      },
+      {
+        "executionId": "8c1dc6b4-911d-42f7-8e12-9f547b52c2f8",
+        "chatSessionId": "sess_7145b3c6-80d9-45ad-81a5-fa119a5a7bba",
+        "timestamp": 1796109406799
+      }
+    ],
+    "1.2 Scaffold `packages/skeleton` package": [
+      {
+        "executionId": "8c1dc6b4-911d-42f7-8e12-9f547b52c2f8",
+        "chatSessionId": "sess_7145b3c6-80d9-45ad-81a5-fa119a5a7bba",
+        "timestamp": 1796109418371
+      },
+      {
+        "executionId": "8c1dc6b4-911d-42f7-8e12-9f547b52c2f8",
+        "chatSessionId": "sess_7145b3c6-80d9-45ad-81a5-fa119a5a7bba",
+        "timestamp": 1796109798677
+      }
+    ],
+    "1.3 Scaffold both app workspaces": [
+      {
+        "executionId": "8c1dc6b4-911d-42f7-8e12-9f547b52c2f8",
+        "chatSessionId": "sess_7145b3c6-80d9-45ad-81a5-fa119a5a7bba",
+        "timestamp": 1796109418392
+      },
+      {
+        "executionId": "8c1dc6b4-911d-42f7-8e12-9f547b52c2f8",
+        "chatSessionId": "sess_7145b3c6-80d9-45ad-81a5-fa119a5a7bba",
+        "timestamp": 1796109798702
+      }
+    ],
+    "1. Scaffold workspace, tooling, and shared configuration": [
+      {
+        "executionId": "8c1dc6b4-911d-42f7-8e12-9f547b52c2f8",
+        "chatSessionId": "sess_7145b3c6-80d9-45ad-81a5-fa119a5a7bba",
+        "timestamp": 1796109798717
+      }
+    ]
+  }
+}
