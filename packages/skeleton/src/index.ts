@@ -10,12 +10,21 @@ export type {
   TourPackage,
   ContactInfo,
   GalleryImage,
+  ImageRef,
   ThemeTokens,
   TranslationDict,
+  ChatConfig,
   TranslationKey,
   Lang,
   SiteConfig,
 } from './schema'
+export { TRANSLATION_KEYS } from './schema'
+export {
+  validateBusinessData,
+  validateSiteConfig,
+  ConfigValidationError,
+} from './schema'
+export type { ValidationIssue } from './schema'
 export { defineConfig } from './config'
 export type { ValidatedSiteConfig, I18nApi } from './config'
 export { I18nProvider, useI18n, LANG_STORAGE_KEY } from './i18n'

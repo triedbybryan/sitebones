@@ -1,5 +1,6 @@
 import type { SiteConfig } from './schema'
 import type { Lang, TranslationKey } from './schema'
+import { assertValidSiteConfig } from './schema/validate'
 
 /**
  * A SiteConfig that has passed runtime validation (Requirement 10.1).
@@ -16,10 +17,12 @@ export interface I18nApi {
 }
 
 /**
- * Runtime-validates a SiteConfig and returns the validated config.
- * Scaffolding placeholder — full validation lands in task 2.2; for now the
- * input is passed through under the validated type.
+ * Runtime-validates a SiteConfig (business data, translations, theme
+ * tokens) and returns the validated config. Throws a descriptive
+ * `ConfigValidationError` listing every failed field, so malformed
+ * configuration fails at startup — never mid-render (Requirement 10.1).
  */
 export function defineConfig(input: SiteConfig): ValidatedSiteConfig {
+  assertValidSiteConfig(input)
   return input as ValidatedSiteConfig
 }

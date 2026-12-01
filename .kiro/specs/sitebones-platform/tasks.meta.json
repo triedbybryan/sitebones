@@ -43,6 +43,37 @@
         "chatSessionId": "sess_7145b3c6-80d9-45ad-81a5-fa119a5a7bba",
         "timestamp": 1796109798717
       }
+    ],
+    "2.1 Implement `schema/types.ts`": [
+      {
+        "executionId": "9cb95317-5cb9-4b28-847f-2668ef835008",
+        "chatSessionId": "sess_ca5a5c91-e0c0-4634-afe9-6d44fcdc2b7d",
+        "timestamp": 1796110152847
+      },
+      {
+        "executionId": "9cb95317-5cb9-4b28-847f-2668ef835008",
+        "chatSessionId": "sess_ca5a5c91-e0c0-4634-afe9-6d44fcdc2b7d",
+        "timestamp": 1796110276069
+      }
+    ],
+    "2.2 Implement `schema/validate.ts` runtime validation": [
+      {
+        "executionId": "9cb95317-5cb9-4b28-847f-2668ef835008",
+        "chatSessionId": "sess_ca5a5c91-e0c0-4634-afe9-6d44fcdc2b7d",
+        "timestamp": 1796110281370
+      },
+      {
+        "executionId": "9cb95317-5cb9-4b28-847f-2668ef835008",
+        "chatSessionId": "sess_ca5a5c91-e0c0-4634-afe9-6d44fcdc2b7d",
+        "timestamp": 1796110438083
+      }
+    ],
+    "2. Skeleton schema and config assembly": [
+      {
+        "executionId": "9cb95317-5cb9-4b28-847f-2668ef835008",
+        "chatSessionId": "sess_ca5a5c91-e0c0-4634-afe9-6d44fcdc2b7d",
+        "timestamp": 1796110438108
+      }
     ]
   }
 }

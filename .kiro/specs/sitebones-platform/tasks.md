@@ -28,13 +28,13 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - Create empty `api/chat.ts` placeholder, `src/main.tsx`, and `config/` + `i18n/` directories
     - _Requirements: 9.1, 9.3_
 
-- [ ] 2. Skeleton schema and config assembly
-  - [ ] 2.1 Implement `schema/types.ts`
+- [x] 2. Skeleton schema and config assembly
+  - [x] 2.1 Implement `schema/types.ts`
     - Implement all data model types from design: `Lang`, `ServiceItem`, `TeamMember`, `FleetItem`, `TourPackage`, `ContactInfo`, `GalleryImage`, `BusinessData`, `ThemeTokens`, `TranslationDict`, `SiteConfig`
     - Export a `TranslationKey` union for every key skeleton components reference (e.g. `nav.services`, `chat.title`, `contact.send`)
     - _Requirements: 1.1, 10.2_
 
-  - [ ] 2.2 Implement `schema/validate.ts` runtime validation
+  - [x] 2.2 Implement `schema/validate.ts` runtime validation
     - Implement `validateBusinessData(input)` walking all fields: required fields present, `Record<Lang, string>` completeness (en/zh/ms) per localized field, array contents, URL/image path shapes, alt text present in all three languages
     - Collect *all* violations into one `ConfigValidationError` with per-field messages
     - Implement `defineConfig(input: SiteConfig): ValidatedSiteConfig` running validation at startup, throwing descriptive errors (never mid-render)
