@@ -27,7 +27,8 @@ export {
 export type { ValidationIssue } from './schema'
 export { defineConfig } from './config'
 export type { ValidatedSiteConfig, I18nApi } from './config'
-export { I18nProvider, useI18n, LANG_STORAGE_KEY } from './i18n'
+export { I18nProvider, useI18n, LANG_STORAGE_KEY, initialLang, readInitialLang, saveLang } from './i18n'
+export type { I18nProviderProps, TranslateKey, Translations } from './i18n'
 export { ThemeProvider, useTheme, buildCssVars } from './theme'
 export {
   Header,

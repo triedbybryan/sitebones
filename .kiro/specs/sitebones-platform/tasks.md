@@ -49,15 +49,15 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - Test that a malformed config produces an error listing every failed field, and a valid one passes silently
     - _Requirements: 10.1_
 
-- [ ] 3. Skeleton i18n system
-  - [ ] 3.1 Implement `I18nProvider` and translation lookup
+- [x] 3. Skeleton i18n system
+  - [x] 3.1 Implement `I18nProvider` and translation lookup
     - `I18nProvider` holds `Active_Language`, exposes `t(key, params?)` with param interpolation
     - Lookup order: active-language dictionary → `en` dictionary → key string as last resort
     - Module-level synchronous read of `sitebones.lang` from localStorage before first paint, defaulting to `en`
     - On language change: guarded (try/catch) write to localStorage and synchronous context re-render
     - _Requirements: 3.1, 3.2, 3.3, 3.4, 3.6_
 
-  - [ ] 3.2 Implement `LanguageSwitcher`
+  - [x] 3.2 Implement `LanguageSwitcher`
     - Labeled `<select>` wired to `useI18n().setLang`, `aria-label` from translations, keyboard operable
     - _Requirements: 2.2, 4.4, 8.2_
 

@@ -65,7 +65,7 @@ describe('config validation smoke', () => {
     bad.business.contact.email = 'not-an-email'
     bad.business.contact.mapUrl = 'ftp://nope'
     bad.business.tagline.zh = ''
-    bad.business.gallery[0]!.alt = { en: 'only english' } as never
+    bad.business.gallery![0]!.alt = { en: 'only english' } as never
     const errors = validateBusinessData(bad.business)
     expect(errors.length).toBeGreaterThan(0)
     const fields = errors.map((e) => e.field)

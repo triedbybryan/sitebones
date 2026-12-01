@@ -74,6 +74,37 @@
         "chatSessionId": "sess_ca5a5c91-e0c0-4634-afe9-6d44fcdc2b7d",
         "timestamp": 1796110438108
       }
+    ],
+    "3.1 Implement `I18nProvider` and translation lookup": [
+      {
+        "executionId": "28a202c5-1f24-43fe-9d52-b88977a69531",
+        "chatSessionId": "sess_ef1ee1e7-48a5-4e45-af1d-41986743e7ab",
+        "timestamp": 1796110637263
+      },
+      {
+        "executionId": "28a202c5-1f24-43fe-9d52-b88977a69531",
+        "chatSessionId": "sess_ef1ee1e7-48a5-4e45-af1d-41986743e7ab",
+        "timestamp": 1796110877914
+      }
+    ],
+    "3.2 Implement `LanguageSwitcher`": [
+      {
+        "executionId": "28a202c5-1f24-43fe-9d52-b88977a69531",
+        "chatSessionId": "sess_ef1ee1e7-48a5-4e45-af1d-41986743e7ab",
+        "timestamp": 1796110884937
+      },
+      {
+        "executionId": "28a202c5-1f24-43fe-9d52-b88977a69531",
+        "chatSessionId": "sess_ef1ee1e7-48a5-4e45-af1d-41986743e7ab",
+        "timestamp": 1796111036998
+      }
+    ],
+    "3. Skeleton i18n system": [
+      {
+        "executionId": "28a202c5-1f24-43fe-9d52-b88977a69531",
+        "chatSessionId": "sess_ef1ee1e7-48a5-4e45-af1d-41986743e7ab",
+        "timestamp": 1796111037014
+      }
     ]
   }
 }
