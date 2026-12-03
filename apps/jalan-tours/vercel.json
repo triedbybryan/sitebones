@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "node ../../node_modules/esbuild/bin/esbuild api/chat.ts --bundle --platform=node --format=esm --outfile=api/chat.js && mv api/chat.ts chat.entry.ts && vite build",
+  "buildCommand": "../../node_modules/esbuild/bin/esbuild api/chat.ts --bundle --platform=node --format=esm --outfile=api/chat.js && mv api/chat.ts chat.entry.ts && vite build",
   "outputDirectory": "dist",
   "rewrites": [
     {
