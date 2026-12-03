@@ -188,7 +188,7 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - Key completeness across en/zh/ms, config validation, no-console-error mount, and a `buildCssVars` example test asserting the two apps' token sets produce distinct values
     - _Requirements: 10.3, 10.4, 8.4, 7.3_
 
-- [ ] 11. Cross-app translation completeness verification
+- [x] 11. Cross-app translation completeness verification
   - Consolidate Property 1 coverage for both apps and the skeleton: a single completeness test asserting every referenced key exists in all three languages in both apps
   - _Requirements: 3.5, 10.3, 10.4_
 
