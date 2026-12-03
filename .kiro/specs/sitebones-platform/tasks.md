@@ -211,7 +211,7 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - axe (jest-axe or vitest-axe) pass on mounted demo pages: landmarks, alt text, contrast on body text against Theme_Tokens backgrounds, keyboard reachability of Language_Switcher, forms, navigation, and Chat_Widget
     - _Requirements: 8.1, 8.2, 8.3_
 
-- [ ] 14. Final checkpoint — all verification green
+- [x] 14. Final checkpoint — all verification green
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes
