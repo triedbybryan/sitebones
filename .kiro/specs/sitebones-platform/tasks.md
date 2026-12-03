@@ -2,7 +2,7 @@
 
 ## Overview
 
-Build the SiteBones monorepo from scratch: an npm-workspaces repository with a reusable React + TypeScript + Tailwind site foundation (`packages/skeleton`) and two demo apps (`apps/seroja-beauty`, `apps/jalan-tours`) that are configured purely through Business_Data, Theme_Tokens, and Translations. The skeleton supplies layout primitives, a trilingual i18n system with localStorage persistence, a theming layer over CSS custom properties, and an AI chat widget with a multilingual canned-reply mock mode and a serverless live mode (Vercel `/api/chat`) that keeps the LLM API key server-side. Testing uses Vitest with `fast-check` property-based tests tied to the nine correctness properties in design.md, plus unit, integrity, and accessibility tests. All work happens in `/home/bryan/sitebones` (TypeScript throughout — the design's data models and public API are TypeScript).
+Build the SiteBones monorepo from scratch: an npm-workspaces repository with a reusable React + TypeScript + Tailwind site foundation (`packages/skeleton`) and two demo apps (`apps/seroja-beauty`, `apps/jalan-tours`) that are configured purely through Business_Data, Theme_Tokens, and Translations. The skeleton supplies layout primitives, a trilingual i18n system with localStorage persistence, a theming layer over CSS custom properties, and an AI chat widget with a multilingual canned-reply mock mode and a serverless live mode (Vercel `/api/chat`) that keeps the LLM API key server-side. Testing uses Vitest with `fast-check` property-based tests tied to the nine correctness properties in design.md, plus unit, integrity, and accessibility tests. All work happens in this repository (TypeScript throughout — the design's data models and public API are TypeScript).
 
 ## Tasks
 
@@ -192,12 +192,12 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
   - Consolidate Property 1 coverage for both apps and the skeleton: a single completeness test asserting every referenced key exists in all three languages in both apps
   - _Requirements: 3.5, 10.3, 10.4_
 
-- [ ] 12. Documentation
-  - [ ] 12.1 Write `packages/skeleton/README.md` — create-a-new-site guide
+- [x] 12. Documentation
+  - [x] 12.1 Write `packages/skeleton/README.md` — create-a-new-site guide
     - Step-by-step beginner guide: copy an app, edit Business_Data/Theme_Tokens/Translations, run and deploy; a developer with basic React knowledge can produce a working site
     - _Requirements: 1.3, 1.4_
 
-  - [ ] 12.2 Write root `README.md` and verify repo hygiene
+  - [x] 12.2 Write root `README.md` and verify repo hygiene
     - Root README: install, dev, build, test instructions; Vercel deploy steps for both apps including the optional serverless chat function and `LLM_API_Key` env setup
     - Verify MIT `LICENSE` at root; confirm no secrets, real customer leads, pricing engine code, or private business pipeline code anywhere in the tree (add `.gitignore` entries for `.env`)
     - _Requirements: 9.3, 9.4, 9.5_

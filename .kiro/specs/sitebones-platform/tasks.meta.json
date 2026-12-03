@@ -320,6 +320,37 @@
         "chatSessionId": "sess_21f1f13a-a1ce-4402-ad9f-f058294ecbca",
         "timestamp": 1796272371845
       }
+    ],
+    "12.1 Write `packages/skeleton/README.md` — create-a-new-site guide": [
+      {
+        "executionId": "f3ce5754-adc9-4b07-98a8-698e64352106",
+        "chatSessionId": "sess_098d736b-3d00-40b9-bf78-bc94a4d3b864",
+        "timestamp": 1796272796949
+      },
+      {
+        "executionId": "f3ce5754-adc9-4b07-98a8-698e64352106",
+        "chatSessionId": "sess_098d736b-3d00-40b9-bf78-bc94a4d3b864",
+        "timestamp": 1796272927272
+      }
+    ],
+    "12.2 Write root `README.md` and verify repo hygiene": [
+      {
+        "executionId": "f3ce5754-adc9-4b07-98a8-698e64352106",
+        "chatSessionId": "sess_098d736b-3d00-40b9-bf78-bc94a4d3b864",
+        "timestamp": 1796272798506
+      },
+      {
+        "executionId": "f3ce5754-adc9-4b07-98a8-698e64352106",
+        "chatSessionId": "sess_098d736b-3d00-40b9-bf78-bc94a4d3b864",
+        "timestamp": 1796272927929
+      }
+    ],
+    "12. Documentation": [
+      {
+        "executionId": "f3ce5754-adc9-4b07-98a8-698e64352106",
+        "chatSessionId": "sess_098d736b-3d00-40b9-bf78-bc94a4d3b864",
+        "timestamp": 1796272927947
+      }
     ]
   }
 }
