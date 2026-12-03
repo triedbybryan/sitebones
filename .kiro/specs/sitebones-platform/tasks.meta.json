@@ -234,6 +234,18 @@
         "chatSessionId": "sess_3db4012c-6807-4730-a0e9-a1560e62c31a",
         "timestamp": 1796266726421
       }
+    ],
+    "8. Checkpoint — core skeleton complete": [
+      {
+        "executionId": "c9e644a8-777e-4088-9e33-92cbac53b532",
+        "chatSessionId": "sess_e942b0b4-2305-4a0b-ac48-700527565e94",
+        "timestamp": 1796267199901
+      },
+      {
+        "executionId": "c9e644a8-777e-4088-9e33-92cbac53b532",
+        "chatSessionId": "sess_e942b0b4-2305-4a0b-ac48-700527565e94",
+        "timestamp": 1796267254380
+      }
     ]
   }
 }

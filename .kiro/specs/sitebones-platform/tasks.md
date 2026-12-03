@@ -145,7 +145,7 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - **Validates: Requirements 5.1, 5.3**
     - For generated business data, Lang, and question, the built prompt instructs answering in that Lang, contains a service name or hours string, and never contains the LLM_API_Key
 
-- [ ] 8. Checkpoint — core skeleton complete
+- [x] 8. Checkpoint — core skeleton complete
   - Ensure all tests pass (`npm test` at root), ask the user if questions arise.
 
 - [ ] 9. Seroja Beauty demo app
