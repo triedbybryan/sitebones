@@ -1,24 +1,47 @@
-import type { IncomingMessage, ServerResponse } from 'node:http'
+import { createChatHandler } from '@sitebones/skeleton/server'
+import type { BusinessData } from '@sitebones/skeleton'
 
 /**
- * Serverless chat endpoint for Vercel (`/api/chat`).
+ * Vercel serverless function for `/api/chat`. All logic lives in the
+ * skeleton's shared handler; this file only supplies the app's public
+ * business info. `LLM_API_Key` is read from the host environment.
  *
- * Placeholder: reads no LLM key yet. When no `LLM_API_Key` is present, it
- * self-detects and returns mock-equivalent replies (Requirement 5.5). The
- * live LLM mode and prompt assembly from public Business_Data are wired in
- * a later task.
+ * TODO (Task 9.1/9.2): replace this placeholder with `config/business.ts`
+ * and `config/chat.ts`. The data below is fictional and public.
  */
-export default function handler(req: IncomingMessage, res: ServerResponse): void {
-  res.statusCode = 200
-  res.setHeader('content-type', 'application/json')
-  res.end(
-    JSON.stringify({
-      reply: {
-        en: 'Thank you for your message! (mock reply)',
-        zh: '感谢您的留言！（模拟回复）',
-        ms: 'Terima kasih atas mesej anda! (balasan olok-olok)',
+const business: BusinessData = {
+  siteName: 'Seroja Beauty',
+  tagline: {
+    en: 'Soft, elegant beauty care in Johor Bahru',
+    zh: '新山柔和优雅的美容护理',
+    ms: 'Rawatan kecantikan lembut dan elegan di Johor Bahru',
+  },
+  contact: {
+    phone: '+60 7-000 0000',
+    email: 'hello@example.com',
+    address: {
+      en: '1 Jalan Contoh, Johor Bahru',
+      zh: '新山 Jalan Contoh 1 号',
+      ms: '1 Jalan Contoh, Johor Bahru',
+    },
+    hours: {
+      en: 'Daily 10am to 8pm',
+      zh: '每天上午10点至晚上8点',
+      ms: 'Setiap hari 10 pagi hingga 8 malam',
+    },
+  },
+  services: [
+    {
+      id: 'facial',
+      name: { en: 'Signature Facial', zh: '招牌面部护理', ms: 'Facial Signature' },
+      description: {
+        en: 'A relaxing deep-cleansing facial.',
+        zh: '舒缓的深层清洁面部护理。',
+        ms: 'Facial pembersihan mendalam yang menenangkan.',
       },
-      mode: 'mock',
-    }),
-  )
+      priceFrom: 'RM 120',
+    },
+  ],
 }
+
+export default createChatHandler({ business })

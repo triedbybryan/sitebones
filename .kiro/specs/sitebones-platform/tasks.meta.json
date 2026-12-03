@@ -215,6 +215,25 @@
         "chatSessionId": "sess_291b4ef2-a6ea-477f-bb0e-86512856e413",
         "timestamp": 1796115233793
       }
+    ],
+    "7.1 Implement `/api/chat` handler": [
+      {
+        "executionId": "c277441f-66a3-4888-9998-ad3d3496b566",
+        "chatSessionId": "sess_3db4012c-6807-4730-a0e9-a1560e62c31a",
+        "timestamp": 1796266391636
+      },
+      {
+        "executionId": "c277441f-66a3-4888-9998-ad3d3496b566",
+        "chatSessionId": "sess_3db4012c-6807-4730-a0e9-a1560e62c31a",
+        "timestamp": 1796266726401
+      }
+    ],
+    "7. Serverless chat function (shared shape, per app)": [
+      {
+        "executionId": "c277441f-66a3-4888-9998-ad3d3496b566",
+        "chatSessionId": "sess_3db4012c-6807-4730-a0e9-a1560e62c31a",
+        "timestamp": 1796266726421
+      }
     ]
   }
 }

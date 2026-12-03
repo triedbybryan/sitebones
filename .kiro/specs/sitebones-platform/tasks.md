@@ -122,8 +122,8 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - **Validates: Requirements 4.2, 4.3, 10.5**
     - `chat.mock.spec.ts`: for generated business data and each Lang, reply is non-empty, in that Lang, references a service name or hours string, differs across Langs, and resolves within the 1s bound
 
-- [ ] 7. Serverless chat function (shared shape, per app)
-  - [ ] 7.1 Implement `/api/chat` handler
+- [x] 7. Serverless chat function (shared shape, per app)
+  - [x] 7.1 Implement `/api/chat` handler
     - Read `LLM_API_Key` from `process.env` only; if absent, return `{ mode: "mock", reply }` with canned reply selected by request `lang`
     - If present: build prompt from embedded Public_Business_Info + question + language directive, call LLM with 12s timeout, return `{ mode: "live", reply }`
     - On LLM failure/timeout/non-200/malformed body: graceful fallback reply in the visitor's language, total under 15s

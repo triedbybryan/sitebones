@@ -1,24 +1,47 @@
-import type { IncomingMessage, ServerResponse } from 'node:http'
+import { createChatHandler } from '@sitebones/skeleton/server'
+import type { BusinessData } from '@sitebones/skeleton'
 
 /**
- * Serverless chat endpoint for Vercel (`/api/chat`).
+ * Vercel serverless function for `/api/chat`. All logic lives in the
+ * skeleton's shared handler; this file only supplies the app's public
+ * business info. `LLM_API_Key` is read from the host environment.
  *
- * Placeholder: reads no LLM key yet. When no `LLM_API_Key` is present, it
- * self-detects and returns mock-equivalent replies (Requirement 5.5). The
- * live LLM mode and prompt assembly from public Business_Data are wired in
- * a later task.
+ * TODO (Task 10.1/10.2): replace this placeholder with `config/business.ts`
+ * and `config/chat.ts`. The data below is fictional and public.
  */
-export default function handler(req: IncomingMessage, res: ServerResponse): void {
-  res.statusCode = 200
-  res.setHeader('content-type', 'application/json')
-  res.end(
-    JSON.stringify({
-      reply: {
-        en: 'Thank you for your message! (mock reply)',
-        zh: '感谢您的留言！（模拟回复）',
-        ms: 'Terima kasih atas mesej anda! (balasan olok-olok)',
+const business: BusinessData = {
+  siteName: 'Jalan Tours',
+  tagline: {
+    en: 'Car rental and day tours from Johor Bahru',
+    zh: '新山租车与一日游',
+    ms: 'Sewa kereta dan lawatan sehari dari Johor Bahru',
+  },
+  contact: {
+    phone: '+60 7-000 0001',
+    email: 'hello@example.com',
+    address: {
+      en: '2 Jalan Contoh, Johor Bahru',
+      zh: '新山 Jalan Contoh 2 号',
+      ms: '2 Jalan Contoh, Johor Bahru',
+    },
+    hours: {
+      en: 'Daily 8am to 9pm',
+      zh: '每天上午8点至晚上9点',
+      ms: 'Setiap hari 8 pagi hingga 9 malam',
+    },
+  },
+  services: [
+    {
+      id: 'car-rental',
+      name: { en: 'Car Rental', zh: '租车服务', ms: 'Sewa Kereta' },
+      description: {
+        en: 'Self-drive cars by the day.',
+        zh: '按日计费的自驾租车。',
+        ms: 'Kereta pandu sendiri mengikut hari.',
       },
-      mode: 'mock',
-    }),
-  )
+      priceFrom: 'RM 120/day',
+    },
+  ],
 }
+
+export default createChatHandler({ business })
