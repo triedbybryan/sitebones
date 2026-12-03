@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Jalan Tours: bold, compact typography layered over the skeleton classes. */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* ThemeTokens has no slot for text-transform, so the app applies it here. */
+h1,
+h2,
+h3,
+h4 {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+textarea,
+select,
+button {
+  max-width: 100%;
+}
+
+/*
+ * The skeleton's Header and Footer use dark-on-light text classes, but this
+ * theme has dark teal bars. Re-colour their text here (theme colours are
+ * unchanged). Contrast: #f6f8f8 on #0b4a50 is about 9:1, #e3ecec on #0a2f33
+ * is about 12:1, #ffc9a3 on #0a2f33 is about 11:1.
+ */
+header.bg-header-bg,
+header.bg-header-bg a,
+header.bg-header-bg label {
+  color: #f6f8f8;
+}
+/* The language select keeps a light field, so it needs dark text. */
+header.bg-header-bg select,
+header.bg-header-bg select option {
+  background-color: #f6f8f8;
+  color: #0b4a50;
+}
+header.bg-header-bg a:hover {
+  color: #f6f8f8;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+header.bg-header-bg a:focus-visible,
+footer.bg-footer-bg a:focus-visible {
+  outline-color: #ffc9a3;
+}
+footer.bg-footer-bg,
+footer.bg-footer-bg p,
+footer.bg-footer-bg nav a {
+  color: #e3ecec;
+}
+footer.bg-footer-bg a,
+footer.bg-footer-bg ul a {
+  color: #ffc9a3;
+}
+footer.bg-footer-bg a:hover {
+  color: #ffc9a3;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+/*
+ * The chat toggle is fixed bottom-right (about 7rem wide incl. margin).
+ * Keep it from covering content: reserve a side gutter on wide screens and
+ * bottom space so the last content can scroll clear of it.
+ */
+footer.bg-footer-bg {
+  padding-bottom: 5rem;
+}
+@media (min-width: 1024px) {
+  main .max-w-6xl,
+  footer .max-w-6xl {
+    max-width: min(72rem, calc(100vw - 16rem));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -171,14 +171,14 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - **Validates: Requirements 3.5, 10.3, 10.4**
     - `i18n.completeness.spec.ts`: walk app + skeleton source for `t('…')` keys; assert each exists in all three dictionaries; missing keys in any language fail the test before deploy
 
-- [ ] 10. Jalan Tours demo app
-  - [ ] 10.1 Write Business_Data, Theme_Tokens, and Translations
+- [x] 10. Jalan Tours demo app
+  - [x] 10.1 Write Business_Data, Theme_Tokens, and Translations
     - `config/business.ts`: vehicle fleet (model, category, seats, daily rate, localized features), tour packages (localized itinerary), contact, gallery
     - `config/theme.ts`: deep teal/orange palette, high contrast, condensed bold uppercase headings, small radii (2–6px), compact spacing — clearly distinct from Seroja Beauty
     - Complete trilingual dictionaries; `config/chat.ts` mock replies and public-info prompt for a compare-cars-and-tours assistant persona
     - _Requirements: 7.1, 7.2, 7.3, 7.4_
 
-  - [ ] 10.2 Assemble the app
+  - [x] 10.2 Assemble the app
     - Sections for vehicle fleet, tour packages, enquiry form (required-field validation + localized confirmation), contact, and mounted `ChatWidget`
     - Instantiate the app's `/api/chat` with the tours business info
     - Mobile-first responsive down to 360px

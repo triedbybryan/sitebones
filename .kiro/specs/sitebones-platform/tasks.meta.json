@@ -277,6 +277,37 @@
         "chatSessionId": "sess_0a4dc1ce-0daf-4676-bfce-0ec0c5249b9d",
         "timestamp": 1796268294794
       }
+    ],
+    "10.1 Write Business_Data, Theme_Tokens, and Translations": [
+      {
+        "executionId": "53fb5771-53e6-48b9-8470-784fe58b3b43",
+        "chatSessionId": "sess_49c49099-72c9-48ec-a783-343f6d619ba5",
+        "timestamp": 1796269260166
+      },
+      {
+        "executionId": "53fb5771-53e6-48b9-8470-784fe58b3b43",
+        "chatSessionId": "sess_49c49099-72c9-48ec-a783-343f6d619ba5",
+        "timestamp": 1796269532272
+      }
+    ],
+    "10.2 Assemble the app": [
+      {
+        "executionId": "53fb5771-53e6-48b9-8470-784fe58b3b43",
+        "chatSessionId": "sess_49c49099-72c9-48ec-a783-343f6d619ba5",
+        "timestamp": 1796269532547
+      },
+      {
+        "executionId": "53fb5771-53e6-48b9-8470-784fe58b3b43",
+        "chatSessionId": "sess_49c49099-72c9-48ec-a783-343f6d619ba5",
+        "timestamp": 1796269671128
+      }
+    ],
+    "10. Jalan Tours demo app": [
+      {
+        "executionId": "53fb5771-53e6-48b9-8470-784fe58b3b43",
+        "chatSessionId": "sess_49c49099-72c9-48ec-a783-343f6d619ba5",
+        "timestamp": 1796269671149
+      }
     ]
   }
 }

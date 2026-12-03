@@ -38,6 +38,20 @@ button {
   font-weight: 300;
   max-width: 100%;
 }
+/*
+ * The chat toggle is fixed bottom-right (about 7rem wide incl. margin).
+ * Keep it from covering content: reserve a side gutter on wide screens and
+ * bottom space so the last content can scroll clear of it.
+ */
+footer.bg-footer-bg {
+  padding-bottom: 5rem;
+}
+@media (min-width: 1024px) {
+  main .max-w-6xl,
+  footer .max-w-6xl {
+    max-width: min(72rem, calc(100vw - 16rem));
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
