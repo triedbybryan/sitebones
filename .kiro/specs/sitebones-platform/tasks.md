@@ -148,15 +148,15 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
 - [x] 8. Checkpoint — core skeleton complete
   - Ensure all tests pass (`npm test` at root), ask the user if questions arise.
 
-- [ ] 9. Seroja Beauty demo app
-  - [ ] 9.1 Write Business_Data, Theme_Tokens, and Translations
+- [x] 9. Seroja Beauty demo app
+  - [x] 9.1 Write Business_Data, Theme_Tokens, and Translations
     - `config/business.ts`: salon services (treatments with localized names/descriptions), team, gallery with trilingual alt, contact/hours
     - `config/theme.ts`: pastel rose/sage palette, warm white surfaces, serif display font, light weights, large radii (16–24px), airy spacing
     - `i18n/en.ts`, `zh.ts`, `ms.ts`: complete dictionaries covering every skeleton `TranslationKey` plus app-specific content, identical key sets
     - `config/chat.ts`: mock replies and public-info prompt for a salon front-desk assistant persona
     - _Requirements: 6.1, 6.2, 6.3, 6.4_
 
-  - [ ] 9.2 Assemble the app
+  - [x] 9.2 Assemble the app
     - `main.tsx`: `defineConfig(...)` with the three inputs, wrap in `I18nProvider` + `ThemeProvider`, render page shell with sections for services, team, gallery, booking/contact, and mount `ChatWidget`
     - Instantiate the app's `/api/chat` with the salon business info
     - Mobile-first responsive down to 360px

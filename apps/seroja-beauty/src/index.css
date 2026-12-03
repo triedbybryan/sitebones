@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Seroja Beauty: light, airy typography layered over the skeleton classes. */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  overflow-x: hidden;
+}
+h1,
+h2,
+h3,
+h4,
+.font-bold,
+.font-semibold,
+.font-medium {
+  font-weight: 400;
+}
+h1 {
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+input,
+textarea,
+select,
+button {
+  font-weight: 300;
+  max-width: 100%;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

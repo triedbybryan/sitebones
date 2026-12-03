@@ -3,5 +3,5 @@
   "compilerOptions": {
     "types": ["node"]
   },
-  "include": ["src", "api", "config", "i18n", "vite.config.ts"]
+  "include": ["src", "api", "config", "i18n", "vite.config.ts", "tailwind.config.ts"]
 }
