@@ -38,7 +38,7 @@ function referencedKeys(dirs: string[]): Set<string> {
       for (const re of [KEY_RE, LABEL_RE]) {
         re.lastIndex = 0
         let m: RegExpExecArray | null
-        while ((m = re.exec(src))) keys.add(m[1])
+        while ((m = re.exec(src))) if (m[1]) keys.add(m[1])
       }
     }
   }

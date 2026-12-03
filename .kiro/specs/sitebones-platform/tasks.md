@@ -203,7 +203,7 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - _Requirements: 9.3, 9.4, 9.5_
 
 - [ ] 13. Final verification
-  - [ ] 13.1 Full clean build and test pass
+  - [x] 13.1 Full clean build and test pass
     - From a clean checkout: `npm ci && npm run build` type-checks and builds all workspaces with zero TS errors; `npm test` runs all unit, property, and integrity tests green
     - _Requirements: 9.2, 9.5_
 
