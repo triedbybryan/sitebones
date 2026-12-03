@@ -12,6 +12,7 @@ export const en = {
   'nav.gallery': 'Gallery',
   'nav.contact': 'Book a Visit',
   'nav.ariaLabel': 'Main navigation',
+  'nav.footerAriaLabel': 'Footer navigation',
   // Page shell
   'shell.skipToContent': 'Skip to main content',
   // Hero

@@ -9,6 +9,7 @@ export const zh = {
   'nav.gallery': '相册',
   'nav.contact': '预约到访',
   'nav.ariaLabel': '主导航',
+  'nav.footerAriaLabel': '页脚导航',
   'shell.skipToContent': '跳到主要内容',
   'hero.cta': '预约护理',
   'hero.secondaryCta': '查看护理项目',

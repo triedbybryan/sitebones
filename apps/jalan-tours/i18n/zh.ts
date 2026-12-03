@@ -11,6 +11,7 @@ export const zh = {
   'nav.gallery': '图集',
   'nav.contact': '咨询',
   'nav.ariaLabel': '主导航',
+  'nav.footerAriaLabel': '页脚导航',
   // Page shell
   'shell.skipToContent': '跳到主要内容',
   // Hero

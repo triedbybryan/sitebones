@@ -11,6 +11,7 @@ export const ms = {
   'nav.gallery': 'Galeri',
   'nav.contact': 'Pertanyaan',
   'nav.ariaLabel': 'Navigasi utama',
+  'nav.footerAriaLabel': 'Navigasi pengaki',
   // Page shell
   'shell.skipToContent': 'Langkau ke kandungan utama',
   // Hero

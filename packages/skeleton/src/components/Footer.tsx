@@ -29,7 +29,7 @@ export function Footer({ siteName, navLinks, socials }: FooterProps): JSX.Elemen
     <footer className="bg-footer-bg font-body text-body">
       <div className="mx-auto max-w-6xl px-4 py-10">
         {navLinks && navLinks.length > 0 && (
-          <nav aria-label={t('nav.ariaLabel')}>
+          <nav aria-label={t('nav.footerAriaLabel')}>
             <ul className="mb-6 flex flex-wrap gap-6">
               {navLinks.map((link) => (
                 <li key={link.href}>

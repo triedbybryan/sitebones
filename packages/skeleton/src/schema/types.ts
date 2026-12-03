@@ -142,6 +142,7 @@ export const TRANSLATION_KEYS = [
   'nav.gallery',
   'nav.contact',
   'nav.ariaLabel',
+  'nav.footerAriaLabel',
   // Page shell
   'shell.skipToContent',
   // Hero

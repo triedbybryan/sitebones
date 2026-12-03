@@ -9,6 +9,7 @@ export const ms = {
   'nav.gallery': 'Galeri',
   'nav.contact': 'Tempah Lawatan',
   'nav.ariaLabel': 'Navigasi utama',
+  'nav.footerAriaLabel': 'Navigasi pengaki',
   'shell.skipToContent': 'Langkau ke kandungan utama',
   'hero.cta': 'Tempah janji temu',
   'hero.secondaryCta': 'Lihat rawatan',

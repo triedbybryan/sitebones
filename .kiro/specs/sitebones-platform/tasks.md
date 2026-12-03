@@ -202,12 +202,12 @@ Build the SiteBones monorepo from scratch: an npm-workspaces repository with a r
     - Verify MIT `LICENSE` at root; confirm no secrets, real customer leads, pricing engine code, or private business pipeline code anywhere in the tree (add `.gitignore` entries for `.env`)
     - _Requirements: 9.3, 9.4, 9.5_
 
-- [ ] 13. Final verification
+- [x] 13. Final verification
   - [x] 13.1 Full clean build and test pass
     - From a clean checkout: `npm ci && npm run build` type-checks and builds all workspaces with zero TS errors; `npm test` runs all unit, property, and integrity tests green
     - _Requirements: 9.2, 9.5_
 
-  - [ ] 13.2 Accessibility verification
+  - [x] 13.2 Accessibility verification
     - axe (jest-axe or vitest-axe) pass on mounted demo pages: landmarks, alt text, contrast on body text against Theme_Tokens backgrounds, keyboard reachability of Language_Switcher, forms, navigation, and Chat_Widget
     - _Requirements: 8.1, 8.2, 8.3_
 
