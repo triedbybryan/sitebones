@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Sync i18n keys",
+      "description": "When an English locale file changes, keep zh and ms locale files in sync.",
+      "trigger": "PostFileSave",
+      "matcher": "i18n/en\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "An English locale file (apps/*/i18n/en.ts) was just updated. 1) Identify which string keys were added or modified. 2) Check the matching Simplified Chinese (i18n/zh.ts) and Bahasa Malaysia (i18n/ms.ts) files in the same app for these keys. 3) For missing keys, add them with a NEEDS_TRANSLATION marker and a reasonable draft translation if you can. 4) For modified English keys, mark the corresponding zh and ms entries as NEEDS_REVIEW. 5) Keep key order consistent across the three locale files and summarize what changed. Do not invent business facts that are not in the English source."
+      }
+    }
+  ]
+}

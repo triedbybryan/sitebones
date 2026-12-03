@@ -16,6 +16,16 @@ Features:
 - An AI customer-support chat widget on every site. It works without any API key (see [Mock chat mode](#mock-chat-mode)).
 - Responsive, accessible layout. Theme colors, fonts, and radius come from CSS variables, so each app can restyle the shared components.
 
+
+## Live demos
+
+These are the two sites built from the same skeleton. They are public, need no login, and the chat works in mock mode with no API key.
+
+| Site | Live URL |
+| --- | --- |
+| Seroja Beauty | https://sitebones.vercel.app |
+| Jalan Tours | https://sitebones-vayn.vercel.app |
+
 Built with TypeScript, Vite, React, Tailwind CSS, npm workspaces, and Vitest.
 
 This project was created for **Kiroween 2026** (Skeleton Crew). All businesses, people, prices, and images in the demos are **fictional** or placeholders. No real customer data, leads, or private code is included.
@@ -76,7 +86,7 @@ Repeat these steps once for each app:
 
 1. Push this repository to GitHub and choose **Add New... > Project** in Vercel, then import it.
 2. Set **Root Directory** to `apps/seroja-beauty` for the first project, and to `apps/jalan-tours` for the second. Leave "Include source files outside of the Root Directory" enabled, because the apps depend on `packages/skeleton` through npm workspaces.
-3. Framework preset: **Vite**. Each app's `vercel.json` sets the build command (`vite build`), the output directory (`dist`), and a rewrite that sends non-API routes to `index.html`.
+3. Framework preset: **Vite**. Each app's `vercel.json` sets the build command, the output directory (`dist`), and a rewrite that sends non-API routes to `index.html`. On Vercel the build command first bundles `api/chat.ts` (including `@sitebones/skeleton/server`) into `api/chat.bundle.js` so the serverless function can run, then runs `vite build`. That temporary rewrite of `api/chat.ts` happens only during the Vercel build. The file in git stays the real handler.
 4. Deploy. The app's `api/chat.ts` becomes the serverless function at `/api/chat`.
 
 ### Optional: enable live chat

@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Format files on save",
+      "description": "Run Prettier on files the agent saves. Disabled because Prettier is not a dependency of this repo.",
+      "enabled": false,
+      "trigger": "PostFileSave",
+      "matcher": "\\.(ts|tsx|js|jsx|json|css|md)$",
+      "action": {
+        "type": "command",
+        "command": "npx prettier --write {{filePath}}"
+      }
+    }
+  ]
+}
